@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dream Journal AI</title>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header>
+    <h1 id="title-link">Dream Journal AI</h1>
+    <nav>
+      <button id="tab-home">Entries</button>
+      <button id="tab-new">New Entry</button>
+      <button id="theme-toggle">Theme</button>
+    </nav>
+  </header>
+  <main>
+    <section id="view-home" class="view"></section>
+    <section id="view-new" class="view hidden">
+      <form id="new-form">
+        <input id="title" placeholder="Title">
+        <textarea id="text" placeholder="Dream text"></textarea>
+        <button type="submit">Save</button>
+      </form>
+    </section>
+  </main>
+  <script src="bundle.js?v=3"></script>
+</body>
+</html>
